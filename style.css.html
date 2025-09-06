@@ -1,0 +1,107 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  line-height: 1.6; 
+  background: #f9f9f9; 
+  color: #333; 
+}
+
+/* Header */
+header { 
+  background: #00264d; 
+  color: #fff; 
+  padding: 20px 40px; 
+  text-align: center; 
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Navigation */
+nav { 
+  display: flex; 
+  justify-content: center; 
+  background: #004080; 
+  position: sticky; 
+  top: 0; 
+  z-index: 1000; 
+}
+nav a { 
+  color: #fff; 
+  padding: 14px 20px; 
+  text-decoration: none; 
+  font-weight: bold; 
+  transition: 0.3s; 
+}
+nav a:hover { background: #00264d; border-radius: 5px; }
+
+/* Hero */
+.hero { 
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://picsum.photos/1600/600?industrial') no-repeat center center/cover; 
+  color: #fff; 
+  text-align: center; 
+  padding: 120px 20px; 
+}
+.hero h1 { font-size: 3em; margin-bottom: 20px; }
+.hero p { font-size: 1.2em; margin-bottom: 20px; }
+.hero a { 
+  display: inline-block; 
+  padding: 12px 24px; 
+  background: #ffcc00; 
+  color: #00264d; 
+  font-weight: bold; 
+  border-radius: 6px; 
+  text-decoration: none; 
+  transition: 0.3s; 
+}
+.hero a:hover { background: #e6b800; }
+
+/* Sections */
+section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+h2 { color: #004080; margin-bottom: 20px; text-align: center; }
+
+/* Cards */
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 20px; 
+}
+.card { 
+  background: #fff; 
+  border-radius: 10px; 
+  padding: 20px; 
+  text-align: center; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+  transition: transform 0.3s; 
+}
+.card:hover { transform: translateY(-8px); }
+
+/* Contact Form */
+.contact form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: auto; }
+.contact input, .contact textarea { 
+  padding: 12px; 
+  border: 1px solid #ccc; 
+  border-radius: 6px; 
+  font-size: 1em; 
+}
+.contact button { 
+  background: #004080; 
+  color: #fff; 
+  padding: 12px; 
+  border: none; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  font-size: 1.1em; 
+  transition: 0.3s; 
+}
+.contact button:hover { background: #00264d; }
+
+/* Footer */
+footer { 
+  background: #00264d; 
+  color: #fff; 
+  text-align: center; 
+  padding: 20px; 
+  margin-top: 40px; 
+}

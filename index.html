@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unnati Engineers Electrical Panel Manufacturing</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { 
+      font-family: 'Montserrat', sans-serif; 
+      line-height: 1.6; 
+      background: #f9f9f9; 
+      color: #333; 
+    }
+
+    /* Header */
+    header { 
+      background: #00264d; 
+      color: #fff; 
+      padding: 20px 40px; 
+      text-align: center; 
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Navigation */
+    nav { 
+      display: flex; 
+      justify-content: center; 
+      background: #004080; 
+      position: sticky; 
+      top: 0; 
+      z-index: 1000; 
+    }
+    nav a { 
+      color: #fff; 
+      padding: 14px 20px; 
+      text-decoration: none; 
+      font-weight: bold; 
+      transition: 0.3s; 
+    }
+    nav a:hover { background: #00264d; border-radius: 5px; }
+
+    /* Hero Section */
+    .hero { 
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('https://picsum.photos/1600/800?industrial') no-repeat center center/cover; 
+      color: #fff; 
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      min-height: 80vh;
+      padding: 20px;
+    }
+    .hero h1 { font-size: 3em; margin-bottom: 20px; opacity: 0; animation: fadeInUp 1s forwards; }
+    .hero p { font-size: 1.2em; margin-bottom: 20px; opacity: 0; animation: fadeInUp 1s 0.3s forwards; }
+    .hero a { 
+      display: inline-block; 
+      padding: 12px 24px; 
+      background: #ffcc00; 
+      color: #00264d; 
+      font-weight: bold; 
+      border-radius: 6px; 
+      text-decoration: none; 
+      transition: 0.3s; 
+      opacity: 0; 
+      animation: fadeInUp 1s 0.6s forwards;
+    }
+    .hero a:hover { background: #e6b800; }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    /* Section */
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    h2 { color: #004080; margin-bottom: 20px; text-align: center; }
+
+    /* Features Grid */
+    .grid { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+      gap: 20px; 
+      margin-top: 40px;
+    }
+    .card { 
+      background: #fff; 
+      border-radius: 10px; 
+      padding: 30px 20px; 
+      text-align: center; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+      transition: transform 0.3s, box-shadow 0.3s; 
+    }
+    .card:hover { transform: translateY(-10px) scale(1.03); box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
+    .card i { font-size: 2.5em; margin-bottom: 15px; color: #004080; }
+
+    /* Footer */
+    footer { 
+      background: #00264d; 
+      color: #fff; 
+      text-align: center; 
+      padding: 20px; 
+      margin-top: 40px; 
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Unnati Engineers Electrical Panel Manufacturing</h1>
+    <p>Trusted Partner in Power Distribution & Control</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Reliable Electrical Panels for Every Industry</h1>
+    <p>Custom-built solutions for Power, Safety, and Efficiency</p>
+    <a href="products.html">Explore Our Products</a>
+  </div>
+
+  <!-- Features -->
+  <section>
+    <h2>Why Choose Us?</h2>
+    <div class="grid">
+      <div class="card">
+        <i class="fas fa-bolt"></i>
+        <h3>High Performance</h3>
+        <p>Panels designed for durability and efficiency in demanding environments.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Safety First</h3>
+        <p>Every panel is built with international safety standards in mind.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-industry"></i>
+        <h3>Industrial Expertise</h3>
+        <p>Serving power, manufacturing, and automation sectors worldwide.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Unnati Engineers Electrical Panel Manufacturing. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
